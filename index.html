@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Chen | Personal Card</title>
+  <meta name="description" content="Alex Chen 的個人自我介紹網站，包含關於我、事蹟與聯絡方式。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="aurora aurora-left"></div>
+  <div class="aurora aurora-right"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#hero">A.C.</a>
+    <nav class="site-nav">
+      <a href="#about" data-i18n="navAbout">關於我</a>
+      <a href="#achievements" data-i18n="navAchievements">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡我</a>
+    </nav>
+    <div class="header-actions">
+      <button class="toggle-button" id="langToggle" type="button" aria-label="切換語言">EN</button>
+      <button class="toggle-button" id="themeToggle" type="button" aria-label="切換主題">
+        <span class="theme-icon">◐</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="eyebrow">數位產品設計師 / 前端創作者</p>
+        <h1 data-i18n="heroName">Alex Chen</h1>
+        <p class="hero-interest" data-i18n="heroInterest">喜歡把品牌敘事、介面體驗與程式細節揉成一個流暢的作品。</p>
+        <p class="hero-description" data-i18n="heroDescription">
+          我專注於打造兼具美感與商業價值的數位體驗，擅長產品設計、互動開發與跨團隊溝通。
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#contact" data-i18n="heroPrimary">聯絡我</a>
+          <a class="secondary-button" href="#about" data-i18n="heroSecondary">更多關於我</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-orbit">
+          <div class="hero-card glass-card">
+            <p class="card-label" data-i18n="heroCardLabel">目前狀態</p>
+            <h2 data-i18n="heroCardTitle">開放合作中</h2>
+            <p data-i18n="heroCardBody">品牌網站、個人頁面、互動展示與產品原型設計皆可洽談。</p>
+          </div>
+          <div class="floating-chip chip-top">UI / UX</div>
+          <div class="floating-chip chip-bottom">Frontend</div>
+          <div class="floating-chip chip-side">Storytelling</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats section-shell reveal">
+      <div class="glass-card stats-grid">
+        <article>
+          <p class="stat-value">8+</p>
+          <p class="stat-label" data-i18n="statOne">年跨領域設計與開發經驗</p>
+        </article>
+        <article>
+          <p class="stat-value">36</p>
+          <p class="stat-label" data-i18n="statTwo">完成品牌與數位產品專案</p>
+        </article>
+        <article>
+          <p class="stat-value">12</p>
+          <p class="stat-label" data-i18n="statThree">與國際團隊協作的產品發表</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-grid section-shell" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+        <h2 data-i18n="aboutTitle">設計、技術與溝通之間，我喜歡當那個把事情串起來的人。</h2>
+      </div>
+      <div class="about-layout">
+        <article class="glass-card reveal">
+          <h3 data-i18n="aboutCardTitle">個人簡介</h3>
+          <p data-i18n="aboutCardBody">
+            畢業於資訊與設計相關領域，曾在新創團隊、品牌顧問公司與自由接案環境中累積實戰經驗，習慣從使用者需求一路思考到最終落地成果。
+          </p>
+        </article>
+        <article class="glass-card reveal">
+          <h3 data-i18n="focusCardTitle">我在意的事</h3>
+          <ul class="feature-list">
+            <li data-i18n="focusOne">讓複雜資訊變得直覺且可理解</li>
+            <li data-i18n="focusTwo">用細膩動態提升故事感與記憶點</li>
+            <li data-i18n="focusThree">讓團隊協作流程更清楚、更有效率</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell" id="achievements">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="achievementEyebrow">事蹟</p>
+        <h2 data-i18n="achievementTitle">一些代表性的經歷與里程碑。</h2>
+      </div>
+      <div class="achievement-grid">
+        <article class="glass-card reveal achievement-card">
+          <span class="achievement-year">2025</span>
+          <h3 data-i18n="achievementOneTitle">帶領 SaaS 產品改版上線</h3>
+          <p data-i18n="achievementOneBody">整合研究、設計與前端實作流程，讓註冊轉換率提升 28%。</p>
+        </article>
+        <article class="glass-card reveal achievement-card">
+          <span class="achievement-year">2024</span>
+          <h3 data-i18n="achievementTwoTitle">受邀於設計社群分享互動敘事</h3>
+          <p data-i18n="achievementTwoBody">以案例拆解品牌敘事與動態網頁的關係，累積超過 500 名線上參與者。</p>
+        </article>
+        <article class="glass-card reveal achievement-card">
+          <span class="achievement-year">2023</span>
+          <h3 data-i18n="achievementThreeTitle">完成跨國品牌官網專案</h3>
+          <p data-i18n="achievementThreeBody">和行銷、產品與工程團隊跨時區合作，於六週內交付多語系網站。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell extras">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="extraEyebrow">更多資訊</p>
+        <h2 data-i18n="extraTitle">除了工作，我也持續經營自己的靈感來源。</h2>
+      </div>
+      <div class="extra-grid">
+        <article class="glass-card reveal">
+          <h3 data-i18n="extraOneTitle">興趣</h3>
+          <p data-i18n="extraOneBody">街頭攝影、黑膠音樂、咖啡手沖、收集展覽海報。</p>
+        </article>
+        <article class="glass-card reveal">
+          <h3 data-i18n="extraTwoTitle">技能</h3>
+          <p data-i18n="extraTwoBody">Figma、HTML / CSS / JavaScript、Framer、Notion、品牌敘事規劃。</p>
+        </article>
+        <article class="glass-card reveal">
+          <h3 data-i18n="extraThreeTitle">合作偏好</h3>
+          <p data-i18n="extraThreeBody">喜歡與重視內容品質、節奏效率與視覺細節的團隊一起工作。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell contact-shell" id="contact">
+      <div class="glass-card contact-card reveal">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+          <h2 data-i18n="contactTitle">如果你正在規劃一個值得被好好呈現的作品，我很樂意聊聊。</h2>
+          <p class="contact-summary" data-i18n="contactBody">以下資訊皆為示意用假資料，你之後可以直接替換成自己的 Email、社群連結與所在地。</p>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:alex.chen.studio@example.com">alex.chen.studio@example.com</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn / alexchen</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub / alex-portfolio</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram / alexframes</a>
+          <p data-i18n="contactLocation">Based in Taipei, available worldwide.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerText">© 2026 Alex Chen. Built as a bilingual personal card experience.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
