@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-Hant" data-theme="light">
 <head>
   <meta charset="UTF-8">
@@ -11,6 +11,18 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="intro-screen" aria-hidden="true">
+    <div class="intro-content">
+      <p class="intro-kicker">Personal Card Experience</p>
+      <div class="intro-line"></div>
+      <h1 class="intro-title">ALEX CHEN</h1>
+      <p class="intro-subtitle">Designing polished stories through product, motion, and code.</p>
+    </div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true">
+    <span id="scrollProgressBar"></span>
+  </div>
   <div class="aurora aurora-left"></div>
   <div class="aurora aurora-right"></div>
 
@@ -18,6 +30,8 @@
     <a class="brand" href="#hero">A.C.</a>
     <nav class="site-nav">
       <a href="#about" data-i18n="navAbout">關於我</a>
+      <a href="#services" data-i18n="navServices">服務</a>
+      <a href="#journey" data-i18n="navJourney">經歷</a>
       <a href="#achievements" data-i18n="navAchievements">事蹟</a>
       <a href="#contact" data-i18n="navContact">聯絡我</a>
     </nav>
@@ -44,15 +58,17 @@
         </div>
       </div>
       <div class="hero-visual reveal">
-        <div class="hero-orbit">
-          <div class="hero-card glass-card">
+        <div class="hero-orbit" id="heroOrbit">
+          <div class="hero-ring hero-ring-outer"></div>
+          <div class="hero-ring hero-ring-inner"></div>
+          <div class="hero-card glass-card" data-depth="0.24">
             <p class="card-label" data-i18n="heroCardLabel">目前狀態</p>
             <h2 data-i18n="heroCardTitle">開放合作中</h2>
             <p data-i18n="heroCardBody">品牌網站、個人頁面、互動展示與產品原型設計皆可洽談。</p>
           </div>
-          <div class="floating-chip chip-top">UI / UX</div>
-          <div class="floating-chip chip-bottom">Frontend</div>
-          <div class="floating-chip chip-side">Storytelling</div>
+          <div class="floating-chip chip-top" data-depth="0.5">UI / UX</div>
+          <div class="floating-chip chip-bottom" data-depth="0.35">Frontend</div>
+          <div class="floating-chip chip-side" data-depth="0.42">Storytelling</div>
         </div>
       </div>
     </section>
@@ -80,19 +96,93 @@
         <h2 data-i18n="aboutTitle">設計、技術與溝通之間，我喜歡當那個把事情串起來的人。</h2>
       </div>
       <div class="about-layout">
-        <article class="glass-card reveal">
+        <article class="glass-card reveal about-card about-card-wide">
           <h3 data-i18n="aboutCardTitle">個人簡介</h3>
           <p data-i18n="aboutCardBody">
             畢業於資訊與設計相關領域，曾在新創團隊、品牌顧問公司與自由接案環境中累積實戰經驗，習慣從使用者需求一路思考到最終落地成果。
           </p>
         </article>
-        <article class="glass-card reveal">
+        <article class="glass-card reveal about-card">
           <h3 data-i18n="focusCardTitle">我在意的事</h3>
           <ul class="feature-list">
             <li data-i18n="focusOne">讓複雜資訊變得直覺且可理解</li>
             <li data-i18n="focusTwo">用細膩動態提升故事感與記憶點</li>
             <li data-i18n="focusThree">讓團隊協作流程更清楚、更有效率</li>
           </ul>
+        </article>
+        <article class="glass-card reveal about-card">
+          <h3 data-i18n="profileCardTitle">快速資料</h3>
+          <ul class="feature-list">
+            <li data-i18n="profileOne">現居台北，接受遠端與跨國合作</li>
+            <li data-i18n="profileTwo">主要角色：產品設計、前端互動、品牌體驗</li>
+            <li data-i18n="profileThree">合作語言：繁體中文、英文</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell" id="services">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="servicesEyebrow">服務</p>
+        <h2 data-i18n="servicesTitle">從概念、視覺到互動落地，我通常會這樣協助團隊。</h2>
+      </div>
+      <div class="services-grid">
+        <article class="glass-card reveal service-card">
+          <h3 data-i18n="serviceOneTitle">品牌網站設計</h3>
+          <p data-i18n="serviceOneBody">規劃視覺語言、內容節奏與頁面敘事，讓品牌故事有清楚的呈現層次。</p>
+        </article>
+        <article class="glass-card reveal service-card">
+          <h3 data-i18n="serviceTwoTitle">產品展示頁</h3>
+          <p data-i18n="serviceTwoBody">結合互動動畫與資訊架構，讓功能亮點更容易被理解與記住。</p>
+        </article>
+        <article class="glass-card reveal service-card">
+          <h3 data-i18n="serviceThreeTitle">UI / UX 規劃</h3>
+          <p data-i18n="serviceThreeBody">透過流程拆解、線框與高保真畫面，幫助團隊快速對齊方向。</p>
+        </article>
+        <article class="glass-card reveal service-card">
+          <h3 data-i18n="serviceFourTitle">前端互動實作</h3>
+          <p data-i18n="serviceFourBody">以細節驅動整體體驗，把設計稿轉成可操作、可展示、可驗證的介面。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell" id="journey">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="journeyEyebrow">經歷</p>
+        <h2 data-i18n="journeyTitle">幾段塑造我工作方式的虛擬職涯歷程。</h2>
+      </div>
+      <div class="journey-list">
+        <article class="glass-card reveal journey-item">
+          <div class="journey-meta">
+            <span>2026</span>
+            <span data-i18n="journeyOneRole">Independent Designer</span>
+          </div>
+          <h3 data-i18n="journeyOneTitle">以自由顧問身份協助品牌重塑數位體驗</h3>
+          <p data-i18n="journeyOneBody">聚焦在高質感品牌頁、產品展示頁與互動原型，串連策略、內容與視覺敘事。</p>
+        </article>
+        <article class="glass-card reveal journey-item">
+          <div class="journey-meta">
+            <span>2024</span>
+            <span data-i18n="journeyTwoRole">Lead Product Designer</span>
+          </div>
+          <h3 data-i18n="journeyTwoTitle">在 SaaS 團隊帶領新版產品體驗升級</h3>
+          <p data-i18n="journeyTwoBody">協調 PM、工程與品牌團隊，建立設計系統與更一致的互動語言。</p>
+        </article>
+        <article class="glass-card reveal journey-item">
+          <div class="journey-meta">
+            <span>2022</span>
+            <span data-i18n="journeyThreeRole">Brand Experience Designer</span>
+          </div>
+          <h3 data-i18n="journeyThreeTitle">於顧問公司負責品牌網站與活動頁專案</h3>
+          <p data-i18n="journeyThreeBody">經手多個跨市場專案，累積了大量關於溝通節奏與內容整合的經驗。</p>
+        </article>
+        <article class="glass-card reveal journey-item">
+          <div class="journey-meta">
+            <span>2019</span>
+            <span data-i18n="journeyFourRole">Frontend Designer</span>
+          </div>
+          <h3 data-i18n="journeyFourTitle">從前端開發切入，開始重視設計與敘事的整合</h3>
+          <p data-i18n="journeyFourBody">在實作與畫面之間來回琢磨，也逐漸形成現在偏好的產品與品牌混合型角色。</p>
         </article>
       </div>
     </section>
@@ -139,6 +229,10 @@
           <h3 data-i18n="extraThreeTitle">合作偏好</h3>
           <p data-i18n="extraThreeBody">喜歡與重視內容品質、節奏效率與視覺細節的團隊一起工作。</p>
         </article>
+        <article class="glass-card reveal">
+          <h3 data-i18n="extraFourTitle">工作方式</h3>
+          <p data-i18n="extraFourBody">偏好以明確節點、快速迭代與可視化提案推進合作，讓每一輪討論都有結論。</p>
+        </article>
       </div>
     </section>
 
@@ -150,11 +244,62 @@
           <p class="contact-summary" data-i18n="contactBody">以下資訊皆為示意用假資料，你之後可以直接替換成自己的 Email、社群連結與所在地。</p>
         </div>
         <div class="contact-list">
-          <a href="mailto:alex.chen.studio@example.com">alex.chen.studio@example.com</a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn / alexchen</a>
-          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub / alex-portfolio</a>
-          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram / alexframes</a>
-          <p data-i18n="contactLocation">Based in Taipei, available worldwide.</p>
+          <a class="contact-link" href="mailto:alex.chen.studio@example.com">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M3 6.75A2.75 2.75 0 0 1 5.75 4h12.5A2.75 2.75 0 0 1 21 6.75v10.5A2.75 2.75 0 0 1 18.25 20H5.75A2.75 2.75 0 0 1 3 17.25V6.75Zm2.1-.25 6.3 5.18a1 1 0 0 0 1.27 0l6.23-5.18H5.1Zm13.4 11.96V8.22l-5.24 4.35a2.5 2.5 0 0 1-3.2 0L5.5 8.83v9.63c0 .02.02.04.04.04h12.92c.02 0 .04-.02.04-.04Z"/>
+              </svg>
+            </span>
+            <span>alex.chen.studio@example.com</span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M6.94 8.5A1.56 1.56 0 1 0 6.94 5.38a1.56 1.56 0 0 0 0 3.12ZM5.64 9.8h2.6v8.56h-2.6V9.8Zm4.23 0h2.5v1.17h.04c.35-.66 1.2-1.36 2.48-1.36 2.65 0 3.14 1.74 3.14 4v4.75h-2.6v-4.21c0-1-.02-2.29-1.4-2.29-1.4 0-1.61 1.09-1.61 2.22v4.28h-2.55V9.8Z"/>
+              </svg>
+            </span>
+            <span>LinkedIn / alexchen</span>
+          </a>
+          <a class="contact-link" href="https://github.com/" target="_blank" rel="noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 2.75a9.25 9.25 0 0 0-2.92 18.03c.46.08.63-.2.63-.45v-1.72c-2.56.56-3.1-1.08-3.1-1.08-.42-1.07-1.02-1.36-1.02-1.36-.84-.57.06-.56.06-.56.93.07 1.42.95 1.42.95.82 1.42 2.16 1.01 2.69.77.08-.6.32-1.01.58-1.25-2.04-.23-4.19-1.02-4.19-4.56 0-1 .36-1.82.95-2.46-.1-.23-.41-1.16.09-2.42 0 0 .77-.25 2.53.94a8.7 8.7 0 0 1 4.6 0c1.76-1.19 2.53-.94 2.53-.94.5 1.26.19 2.19.1 2.42.59.64.95 1.46.95 2.46 0 3.55-2.15 4.33-4.2 4.55.33.29.62.85.62 1.72v2.55c0 .25.17.53.64.44A9.25 9.25 0 0 0 12 2.75Z"/>
+              </svg>
+            </span>
+            <span>GitHub / alex-portfolio</span>
+          </a>
+          <a class="contact-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M7.25 3.75h9.5a3.5 3.5 0 0 1 3.5 3.5v9.5a3.5 3.5 0 0 1-3.5 3.5h-9.5a3.5 3.5 0 0 1-3.5-3.5v-9.5a3.5 3.5 0 0 1 3.5-3.5Zm0 1.5a2 2 0 0 0-2 2v9.5a2 2 0 0 0 2 2h9.5a2 2 0 0 0 2-2v-9.5a2 2 0 0 0-2-2h-9.5Zm9.88 1.37a.88.88 0 1 1 0 1.76.88.88 0 0 1 0-1.76ZM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm0 1.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/>
+              </svg>
+            </span>
+            <span>Instagram / alexframes</span>
+          </a>
+          <p class="contact-meta">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 21s6-5.73 6-11.06A6 6 0 0 0 6 9.94C6 15.27 12 21 12 21Zm0-8.25a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6Z"/>
+              </svg>
+            </span>
+            <span data-i18n="contactLocation">Based in Taipei, available worldwide.</span>
+          </p>
+          <p class="contact-meta">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 3.5A8.5 8.5 0 1 0 20.5 12 8.51 8.51 0 0 0 12 3.5Zm0 1.5A7 7 0 1 1 5 12a7 7 0 0 1 7-7Zm-.75 2.5h1.5v4.1l2.9 1.74-.78 1.28-3.62-2.17V7.5Z"/>
+              </svg>
+            </span>
+            <span data-i18n="contactAvailability">通常會在 24 小時內回覆合作來信，近期可承接 2 到 6 週的短中期專案。</span>
+          </p>
+          <p class="contact-meta">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M5.5 6.5h13a1 1 0 0 1 1 1v2.2a1 1 0 0 1-.3.71l-5.8 5.79a1 1 0 0 1-.7.3H5.5a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Zm.5 1.5v7h6.09l5.41-5.4V8H6Zm8.75 11H6.25a.75.75 0 0 1 0-1.5h8.5a.75.75 0 0 1 0 1.5Z"/>
+              </svg>
+            </span>
+            <span data-i18n="contactTags">合作類型：品牌網站、產品頁、個人品牌頁、互動展示頁。</span>
+          </p>
         </div>
       </div>
     </section>
